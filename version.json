@@ -1,12 +1,13 @@
 {
   "name": "Bee Yard Wingman",
-  "version": "2026.11.25.1251",
+  "version": "2026.12.01.1958",
   "apk": "https://github.com/PaPaASOT/bee-guy-apiary/releases/download/app/BeeGuyApiary.apk",
   "web": "https://papaasot.github.io/bee-guy-apiary/",
   "notes": [
-    "Signing in is easier.  If you leave Wingman to get the code from your email, it keeps your place when you come back so you can type the code.",
-    "If your email is on your club's member list, signing in takes you straight into the club.  If it isn't yet, Wingman says so and has a Check again button.",
-    "After you sign in, Club shows your club right away, without restarting the app.",
-    "My club has an events calendar.  Members can sign up for volunteer spots and get a reminder email.  A public link lets anyone see the events, or add them to a phone's calendar."
+    "Adding a hive is now a few short steps, one question per page.  You can finish later.",
+    "Replacing a queen is one simpler page, and you can record an introduction frame cage.",
+    "Say \"add a hive\" and Buddy asks where the bees came from, then sets the first check for you.",
+    "New app icon.  New hives show their age in days the first week.",
+    "Signing in no longer erases your own records when example hives are loaded.  Small fixes for small phones and maps."
   ]
 }
