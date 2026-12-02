@@ -1,9 +1,10 @@
 {
   "name": "Bee Yard Wingman",
-  "version": "2026.12.02.1445",
+  "version": "2026.12.02.1637",
   "apk": "https://github.com/PaPaASOT/bee-guy-apiary/releases/download/app/BeeGuyApiary.apk",
   "web": "https://papaasot.github.io/bee-guy-apiary/",
   "notes": [
+    "The microphone now turns off right away when you tap Stop or the X.",
     "Small fixes: number boxes are easier to see and the + and - buttons are bigger.  Loading test yards never changes your own records.  The yard map keeps the hive button above the bottom bar, and zooming with the mouse no longer scrolls the page."
   ]
 }
