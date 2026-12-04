@@ -1,11 +1,13 @@
 {
   "name": "Bee Yard Wingman",
-  "version": "2026.12.04.0007",
+  "version": "2026.12.04.1846",
   "apk": "https://github.com/PaPaASOT/bee-guy-apiary/releases/download/app/BeeGuyApiary.apk",
   "web": "https://papaasot.github.io/bee-guy-apiary/",
   "notes": [
-    "Home is cleaner: today's weather sits next to the ? button, and \"Needs you today\" shows one row per hive, with a red number when something is due or a green check when nothing is.",
-    "During an inspection the X is always in the top right corner, there is one Notes box, and Buddy asks \"What's the queen status\" with all five choices.",
-    "Brood reminders now say to check that hive for capped brood, because brood breaks depend on the queen."
+    "Typing is easier: the keyboard no longer pops up by itself, and the page scrolls normally so the box you are typing in stays above the keyboard.",
+    "On phones, Wingman now stays upright when you turn the phone.  Tablets and Chromebooks can still turn.",
+    "The X always closes the whole-yard walk, even while Wingman is listening, and Back takes you to the screen you came from.",
+    "On a computer, the left menu uses the same pictures as the phone.",
+    "The practice yards now use ZIP 28384."
   ]
 }
