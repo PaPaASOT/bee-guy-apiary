@@ -1,13 +1,13 @@
 {
   "name": "Bee Yard Wingman",
-  "version": "2026.12.04.1846",
+  "version": "2026.12.05.1031",
   "apk": "https://github.com/PaPaASOT/bee-guy-apiary/releases/download/app/BeeGuyApiary.apk",
   "web": "https://papaasot.github.io/bee-guy-apiary/",
   "notes": [
-    "Typing is easier: the keyboard no longer pops up by itself, and the page scrolls normally so the box you are typing in stays above the keyboard.",
-    "On phones, Wingman now stays upright when you turn the phone.  Tablets and Chromebooks can still turn.",
-    "The X always closes the whole-yard walk, even while Wingman is listening, and Back takes you to the screen you came from.",
-    "On a computer, the left menu uses the same pictures as the phone.",
-    "The practice yards now use ZIP 28384."
+    "The Hives screens are easier to use: Delete moved into Edit Hive, a dead-out is offered before deleting, filters start closed, and each hive card shows the queen with a colored dot.",
+    "On a hive page, the history comes first and the tools sit right after it.  The mite chart shows your treatment line in red.",
+    "Compare inspections shows the earlier and later checks side by side.",
+    "You can preview a hive tag before printing it.",
+    "During the whole-yard walk, tapping a hive while Wingman is listening now opens that hive."
   ]
 }
