@@ -1,10 +1,9 @@
 {
   "name": "Bee Yard Wingman",
-  "version": "2026.12.06.0716",
+  "version": "2026.12.06.0801",
   "apk": "https://github.com/PaPaASOT/bee-guy-apiary/releases/download/app/BeeGuyApiary.apk",
   "web": "https://papaasot.github.io/bee-guy-apiary/",
   "notes": [
-    "Home shows today's temperature and wind on the Home line, next to the ? button.",
-    "More small boxes are bigger and easier to tap: disease notes, My words, syrup tanks, candy boards and new gear."
+    "More boxes are bigger and easier to tap: long-hive frame numbers, Replace queen check days, queen rearing dates and notes, and Bloom dates."
   ]
 }
