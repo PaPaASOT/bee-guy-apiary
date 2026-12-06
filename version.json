@@ -1,13 +1,11 @@
 {
   "name": "Bee Yard Wingman",
-  "version": "2026.12.05.1031",
+  "version": "2026.12.05.1930",
   "apk": "https://github.com/PaPaASOT/bee-guy-apiary/releases/download/app/BeeGuyApiary.apk",
   "web": "https://papaasot.github.io/bee-guy-apiary/",
   "notes": [
-    "The Hives screens are easier to use: Delete moved into Edit Hive, a dead-out is offered before deleting, filters start closed, and each hive card shows the queen with a colored dot.",
-    "On a hive page, the history comes first and the tools sit right after it.  The mite chart shows your treatment line in red.",
-    "Compare inspections shows the earlier and later checks side by side.",
-    "You can preview a hive tag before printing it.",
-    "During the whole-yard walk, tapping a hive while Wingman is listening now opens that hive."
+    "A new honey start screen with Buddy when Wingman opens.",
+    "Asking to start a club is one short page: the extra details are optional, and the keyboard waits until you tap a box.",
+    "Queen-cell dates now match everywhere: check for eggs about 29 days after the cells are capped, and look again a week later if there are none.  On the day the queen should come out, open the hive briefly and look at the cell tips."
   ]
 }
