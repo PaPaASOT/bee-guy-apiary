@@ -1,13 +1,14 @@
 {
   "name": "Bee Yard Wingman",
-  "version": "2026.12.08.0732",
+  "version": "2026.12.11.1106",
   "apk": "https://github.com/PaPaASOT/bee-guy-apiary/releases/download/app/BeeGuyApiary.apk",
   "web": "https://papaasot.github.io/bee-guy-apiary/",
   "notes": [
-    "Reminders show Saving while records are being written.  A slow save no longer shows a failure before the write finishes.",
-    "Storage warnings stay out of the way while a sheet is open.",
-    "The queen breeder selection card is easier to use on a small phone.",
-    "Club administrators can see and set the Calendar and slides permission.  The admin side was checked.",
-    "In an inspection, Save brings an unanswered feeder warning into view below the sticky bar."
+    "Buttons like Save and Delete can't be tapped twice by accident, and Yes boxes open away from your finger.",
+    "Talk with no internet now says to download the free speech pack in Settings when you're back online.",
+    "Leaving a reminder you changed asks before throwing the changes away.",
+    "A reminder you were typing comes back if the phone closes the app.",
+    "New setup step and first-Talk card: download the speech pack (free) so Talk works with spotty or no cell service.",
+    "The privacy page now lists support@beeyardwingman.com and our business address."
   ]
 }
