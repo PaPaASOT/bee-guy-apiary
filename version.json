@@ -1,9 +1,14 @@
 {
   "name": "Bee Yard Wingman",
-  "version": "2026.12.15.0739",
+  "version": "2026.12.18.1219",
   "apk": "https://github.com/PaPaASOT/bee-guy-apiary/releases/download/app/BeeGuyApiary.apk",
   "web": "https://papaasot.github.io/bee-guy-apiary/",
   "notes": [
-    "Behind the scenes: we reorganized the app's code so future fixes are safer and faster.  Nothing looks or works differently."
+    "Add many hives at once, with a preview, a duplicate-name check and a way to remove the whole group if you made a mistake.",
+    "Big yards: find a hive by name or pick a page of hives.",
+    "Name this phone in Settings so you can tell your phones apart.",
+    "Fixed: deleting a hive no longer leaves a broken screen.",
+    "Buttons stay reachable above the keyboard and during hands-free listening.",
+    "Club members can ask to join another club, and officers can review the requests."
   ]
 }
